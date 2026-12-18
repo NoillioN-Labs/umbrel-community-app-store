@@ -4,7 +4,7 @@ name: Kaspa Mining Suite 2.0
 tagline: Your node, your miners, a live view of Kaspa
 icon: https://raw.githubusercontent.com/NoillioN-Labs/umbrel-community-app-store/main/noillion-kaspa-mining-suite-2/icon.svg
 category: crypto
-version: "0.8.3"
+version: "0.8.4"
 port: 5560
 description: >-
   Optional KAS + ZKAS merged mining. Configure one owner's public Kaspa and ZKAS
@@ -42,14 +42,11 @@ dependencies: []
 path: ""
 deterministicPassword: true
 releaseNotes: >-
-  Version 0.8.3 adds a sidebar switcher for the teal Kaspa and violet ZKAS
-  workspaces. Overview, Analytics and Node follow the selected network.
-  Miners & workers, Settings and Live logs are shared. ZKAS Analytics includes
-  period filtering and saved discoveries with node-check status. ZKAS rewards
-  remain unverified. The release retains the 0.8.2 mining binaries, existing
-  discovery history, payout addresses, mining ports and database schema 8.
-  Download a database backup before updating in place. Mining services briefly
-  restart during the update.
+  Version 0.8.4 upgrades the Kaspa node and solo Stratum bridge to 2.3.0.
+  On first startup the node automatically rebuilds an older UTXO index from
+  local blockchain data. Allow extra time before solo and merged mining resume.
+  ZKAS remains at 1.0.11 and the merged gateway at 1.0.12.
+  Back up your database and update in place without uninstalling.
 
 gallery:
   - https://raw.githubusercontent.com/NoillioN-Labs/umbrel-community-app-store/main/noillion-kaspa-mining-suite-2/1.png

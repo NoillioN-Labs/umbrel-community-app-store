@@ -43,7 +43,11 @@ workflow.
 
 ## Kaspa Mining Suite 2.0 - Current Release
 
-Version **0.8.3** supports Kaspa-only mining and optional KAS + ZKAS merged mining.
+Version **0.8.4** upgrades the Kaspa node and solo Stratum bridge to **2.3.0**.
+ZKAS stays at **1.0.11** and the merged gateway at **1.0.12**.
+On first startup, Kaspa automatically rebuilds an older UTXO index from local
+blockchain data. Allow extra time for this step before mining resumes.
+
 UI **5560**, Kaspa-only Stratum **5556**, merged Stratum **5558** and Kaspa P2P
 **16111** retain their existing ports. Existing addresses, data paths, service
 identities and the scoped ownership-repair hook are preserved.
@@ -55,8 +59,7 @@ connection instructions for both mining modes.
 
 Kaspa Analytics includes both mining modes, with unique-hash counts, node-resolved
 rewards, block outcomes and a hashrate-based outlook. ZKAS Analytics shows saved
-discoveries and node-check status for the selected period. This release uses the
-same node and bridge binaries as 0.8.2.
+discoveries and node-check status for the selected period.
 
 ZKAS rewards remain unverified. Node visibility and block rewards do not establish
 wallet credit or spendable funds. Missed or earlier session-only discoveries cannot
